@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_bg">#F4F6FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="input_bg">#F8FAFC</color>
+    <color name="input_stroke">#CBD5E1</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="accent">#2563EB</color>
+    <color name="accent_soft">#DBEAFE</color>
+    <color name="accent_text">#1D4ED8</color>
+    <color name="active_bg">#ECFDF5</color>
+    <color name="active_stroke">#10B981</color>
+    <color name="next_bg">#EFF6FF</color>
+    <color name="next_stroke">#3B82F6</color>
+    <color name="warning_bg">#FFFBEB</color>
+    <color name="warning_stroke">#F59E0B</color>
+    <color name="warning_text">#92400E</color>
+    <color name="danger">#DC2626</color>
+    <color name="segment_bg">#E2E8F0</color>
+    <color name="btn_secondary_bg">#E2E8F0</color>
+    <color name="btn_secondary_text">#1E293B</color>
+</resources>

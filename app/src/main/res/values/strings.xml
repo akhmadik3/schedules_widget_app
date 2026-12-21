@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Расписание</string>
+    <string name="widget_name">Расписание (4×2)</string>
+    <string name="widget_description">Текущая и следующие пары с учётом чётности недели</string>
+    <string name="current_week_label">Сейчас:</string>
+    <string name="week_1">Неделя 1</string>
+    <string name="week_2">Неделя 2</string>
+    <string name="table_hint">Для мигающих пар указывай оба варианта через / (Неделя 1 / Неделя 2). Если пары нет на одной из недель — поставь дефис «-»</string>
+    <string name="col_time">Время</string>
+    <string name="col_room">Кабинет</string>
+    <string name="col_subject">Наименование пары</string>
+    <string name="add_lesson">+ Добавить пару</string>
+    <string name="save_schedule">Сохранить</string>
+    <string name="exact_alarm_warning">Чтобы виджет переключал пары ровно по времени и в полночь, разрешите точные будильники.</string>
+    <string name="exact_alarm_action">Разрешить</string>
+</resources>
