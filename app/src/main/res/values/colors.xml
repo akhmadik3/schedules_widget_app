@@ -22,4 +22,20 @@
     <color name="segment_bg">#E2E8F0</color>
     <color name="btn_secondary_bg">#E2E8F0</color>
     <color name="btn_secondary_text">#1E293B</color>
+
+    <!-- Widget (Samsung One UI pure black style) -->
+    <color name="widget_bg">#FF000000</color>
+    <color name="widget_stroke">#1AFFFFFF</color>
+    <color name="widget_panel_bg">#FF141414</color>
+    <color name="widget_panel_stroke">#FF262626</color>
+    <color name="widget_week_pill_bg">#FF1E1E1E</color>
+    <color name="widget_room_pill_bg">#FF222222</color>
+    <color name="widget_progress_bg">#FF2E2E2E</color>
+    <color name="widget_progress_fill">#FFFFFFFF</color>
+    <color name="widget_text_primary">#FFFFFFFF</color>
+    <color name="widget_text_secondary">#CCFFFFFF</color>
+    <color name="widget_text_meta">#B3FFFFFF</color>
+    <color name="widget_text_muted">#99FFFFFF</color>
+    <color name="widget_dot_active">#FFFFFFFF</color>
+    <color name="widget_dot_inactive">#4DFFFFFF</color>
 </resources>

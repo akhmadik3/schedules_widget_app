@@ -61,11 +61,11 @@ object WidgetAlarmScheduler {
             )
         }
 
-        // Обновление ProgressBar во время идущей пары без пробуждения спящего устройства (RTC)
+        // Обновление ProgressBar во время идущей пары или перемены без пробуждения спящего устройства (RTC)
         val snapshot = ScheduleResolver.buildWidgetSnapshot(schedule, anchorMonday, now)
         val progressIntent = createPendingIntent(context, ACTION_PROGRESS_UPDATE, REQ_PROGRESS)
         alarmManager.cancel(progressIntent)
-        if (snapshot.mode == WidgetDisplayMode.IN_PROGRESS) {
+        if (snapshot.mode == WidgetDisplayMode.IN_PROGRESS || snapshot.isBreak) {
             val nextProgressAt = System.currentTimeMillis() + PROGRESS_INTERVAL_MS
             if (nextProgressAt < triggerAtMillis - 5_000L) {
                 alarmManager.set(AlarmManager.RTC, nextProgressAt, progressIntent)
